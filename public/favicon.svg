@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ev-gradient-icon" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="50%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#E879F9" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="40" height="40" rx="10" fill="#0F172A" />
+  <path d="M26 8H30C31.1046 8 32 8.89543 32 10V14L20 32H14L26 8Z" fill="url(#ev-gradient-icon)" />
+  <path d="M14 14L10 22L14 30L18 22L14 14Z" fill="#FFFFFF" />
+</svg>
+
